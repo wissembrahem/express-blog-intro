@@ -1,0 +1,24 @@
+{
+  "name": "express-blog-intro",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/wissembrahem/express-blog-intro#readme",
+  "bugs": {
+    "url": "https://github.com/wissembrahem/express-blog-intro/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wissembrahem/express-blog-intro.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "watch": "node --watch app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
